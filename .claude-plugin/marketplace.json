@@ -1,0 +1,8 @@
+{
+  "name": "agent-plugins",
+  "owner": {
+    "name": "iquyi"
+  },
+  "description": "A public plugin marketplace for Codex and Claude Code.",
+  "plugins": []
+}
